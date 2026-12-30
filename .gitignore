@@ -1,0 +1,5 @@
+bin/
+.rehearse/
+*.out
+coverage.*
+*.test
